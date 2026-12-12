@@ -602,6 +602,7 @@ Please add your language to this list as well while you are making your PR. Put 
 
 What we have so far:
 - en - Reference 
+- ar
 - bg
 - ca
 - cn
