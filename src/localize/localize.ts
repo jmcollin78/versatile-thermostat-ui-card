@@ -22,6 +22,7 @@ import * as bg from './languages/bg.json';
 import * as fi from './languages/fi.json';
 import * as ro from './languages/ro.json';
 import * as ca from './languages/ca.json';
+import * as ar from './languages/ar.json';
 import { HomeAssistant } from '../ha';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -50,6 +51,7 @@ const languages: any = {
   fi: fi,
   ro: ro,
   ca: ca,
+  ar: ar,
 };
 const DEFAULT_LANG = "en";
 
